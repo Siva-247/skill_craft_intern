@@ -1,0 +1,101 @@
+Age,Gender,State,City,Education,Occupation,Salary,MaritalStatus,Height_cm,Weight_kg,BloodGroup,Score
+52,Male,Telangana,Mumbai,PG,Developer,11542,Single,181,65,A-,67
+15,Male,Karnataka,Pune,Diploma,Doctor,31677,Single,190,53,B-,85
+72,Male,Telangana,Chennai,UG,Business,49081,Single,156,98,A+,65
+61,Male,Karnataka,Delhi,PG,Engineer,103105,Married,144,95,AB+,9
+21,Male,Kerala,Mumbai,PhD,Developer,29065,Single,168,46,O+,4
+83,Female,Karnataka,Delhi,School,Teacher,98092,Single,143,42,A+,73
+87,Female,Delhi,Bangalore,PhD,Engineer,64693,Single,149,62,A+,96
+75,Female,Karnataka,Mumbai,PG,Teacher,36962,Single,195,57,A+,37
+75,Female,Telangana,Bangalore,PG,Student,38295,Single,156,77,B+,12
+88,Female,Delhi,Chennai,PG,Engineer,23807,Married,149,54,AB+,30
+24,Female,Telangana,Chennai,PhD,Developer,142396,Single,156,103,O-,46
+3,Female,Tamil Nadu,Mumbai,PG,Engineer,101267,Married,199,67,AB+,99
+22,Male,Tamil Nadu,Mumbai,PhD,Engineer,29870,Married,159,113,B+,87
+53,Male,Delhi,Cochin,PG,Engineer,36790,Single,163,78,O-,51
+2,Male,Kerala,Delhi,UG,Business,128874,Single,144,96,AB+,55
+88,Female,Tamil Nadu,Cochin,PG,Engineer,35289,Single,173,56,A+,14
+30,Female,Karnataka,Delhi,PhD,Teacher,25485,Single,145,83,O+,28
+38,Female,Telangana,Cochin,Diploma,Student,54482,Married,192,64,O-,7
+2,Male,Tamil Nadu,Bangalore,PG,Doctor,96188,Single,141,56,B-,4
+64,Female,Tamil Nadu,Mumbai,Diploma,Engineer,14748,Single,152,52,B-,28
+60,Male,Kerala,Chennai,UG,Developer,13709,Single,182,64,A-,46
+21,Female,Delhi,Delhi,School,Engineer,133961,Single,182,107,O-,67
+33,Female,Delhi,Delhi,UG,Developer,40355,Single,187,49,O+,75
+76,Female,Maharashtra,Chennai,PG,Teacher,52918,Single,150,106,B+,44
+58,Male,Kerala,Cochin,Diploma,Developer,62224,Married,190,57,A+,1
+22,Male,Karnataka,Delhi,Diploma,Doctor,49298,Married,186,73,A-,26
+89,Male,Delhi,Pune,PhD,Student,90219,Single,196,47,B-,94
+49,Female,Telangana,Bangalore,Diploma,Developer,71629,Single,162,79,B+,35
+59,Male,Kerala,Mumbai,PhD,Developer,76040,Single,194,81,B+,35
+42,Male,Tamil Nadu,Chennai,School,Student,38016,Married,155,80,A+,25
+60,Male,Telangana,Mumbai,PG,Doctor,33960,Single,170,45,O-,42
+80,Female,Telangana,Pune,PhD,Engineer,43591,Married,150,91,B-,26
+15,Male,Tamil Nadu,Delhi,School,Developer,113333,Single,193,65,O+,68
+62,Female,Kerala,Delhi,Diploma,Student,124821,Single,155,103,B+,19
+62,Female,Tamil Nadu,Pune,Diploma,Teacher,46395,Single,147,98,A+,10
+47,Male,Maharashtra,Chennai,School,Student,139695,Single,143,95,O+,73
+62,Female,Telangana,Bangalore,Diploma,Teacher,44620,Married,179,98,O-,37
+51,Female,Andhra Pradesh,Hyderabad,School,Doctor,138148,Married,143,109,B-,5
+55,Male,Andhra Pradesh,Chennai,PhD,Engineer,30559,Single,195,72,O-,71
+64,Female,Karnataka,Hyderabad,PhD,Student,103396,Single,164,92,B+,22
+3,Female,Delhi,Pune,School,Business,31732,Married,142,61,O+,46
+51,Female,Tamil Nadu,Cochin,PhD,Developer,101362,Married,171,60,O+,89
+7,Female,Tamil Nadu,Hyderabad,PhD,Doctor,23843,Married,142,109,O+,45
+21,Female,Karnataka,Bangalore,PhD,Student,124065,Married,166,109,B+,11
+73,Male,Karnataka,Cochin,UG,Developer,81726,Single,168,43,B+,89
+39,Male,Karnataka,Hyderabad,PG,Student,27640,Married,171,114,O-,12
+18,Male,Telangana,Pune,Diploma,Teacher,62528,Single,189,101,A-,61
+4,Male,Maharashtra,Cochin,UG,Student,48413,Married,197,101,O-,81
+89,Male,Tamil Nadu,Pune,PhD,Business,62638,Married,190,63,B-,88
+60,Female,Telangana,Hyderabad,School,Student,120133,Married,158,94,A+,96
+14,Male,Karnataka,Pune,PhD,Student,116357,Married,160,48,O+,59
+9,Male,Tamil Nadu,Bangalore,PG,Business,148186,Married,144,42,A-,42
+53,Male,Telangana,Hyderabad,PhD,Doctor,88859,Single,157,70,A+,75
+2,Female,Maharashtra,Hyderabad,School,Student,109657,Single,167,79,A-,99
+84,Male,Telangana,Hyderabad,PG,Business,21023,Married,181,75,AB+,67
+60,Female,Maharashtra,Chennai,PhD,Developer,31447,Married,161,63,O-,4
+71,Male,Karnataka,Chennai,PG,Teacher,135899,Single,160,45,B+,36
+44,Male,Maharashtra,Chennai,Diploma,Teacher,33959,Married,145,105,O+,71
+8,Male,Tamil Nadu,Bangalore,Diploma,Student,76203,Married,140,114,O-,91
+47,Male,Karnataka,Cochin,PhD,Doctor,129156,Single,144,43,A+,30
+35,Female,Tamil Nadu,Pune,PG,Doctor,19337,Married,180,118,AB+,8
+78,Male,Andhra Pradesh,Delhi,School,Developer,56427,Married,151,45,AB+,50
+81,Female,Kerala,Hyderabad,PhD,Student,71529,Single,165,90,AB+,28
+36,Male,Maharashtra,Pune,Diploma,Teacher,112023,Single,185,101,A+,77
+50,Male,Kerala,Hyderabad,Diploma,Doctor,94665,Single,173,96,A+,39
+4,Male,Kerala,Bangalore,PhD,Student,115787,Married,188,105,A+,40
+2,Male,Maharashtra,Hyderabad,PG,Doctor,43307,Single,153,118,A+,85
+6,Female,Karnataka,Chennai,Diploma,Business,137016,Single,165,114,AB+,10
+54,Male,Andhra Pradesh,Delhi,PG,Doctor,14835,Single,184,47,AB+,22
+4,Male,Tamil Nadu,Mumbai,Diploma,Teacher,30159,Single,166,65,A-,0
+54,Male,Telangana,Hyderabad,Diploma,Engineer,131790,Single,148,90,O-,45
+63,Male,Tamil Nadu,Pune,UG,Developer,115616,Single,165,84,O+,20
+18,Female,Telangana,Chennai,Diploma,Developer,88752,Married,196,83,B+,89
+44,Female,Tamil Nadu,Mumbai,School,Teacher,65284,Married,186,44,AB+,35
+34,Male,Maharashtra,Delhi,PhD,Doctor,67043,Single,196,109,B+,53
+74,Female,Andhra Pradesh,Mumbai,PhD,Student,107007,Single,161,65,O-,86
+62,Male,Telangana,Chennai,PG,Doctor,92844,Single,186,107,O-,56
+14,Female,Delhi,Cochin,Diploma,Teacher,37532,Married,195,58,B+,0
+48,Male,Karnataka,Cochin,School,Developer,132402,Married,169,59,AB+,62
+15,Male,Tamil Nadu,Mumbai,PG,Doctor,128012,Married,182,51,B+,53
+72,Male,Tamil Nadu,Bangalore,UG,Developer,146785,Married,187,86,A-,54
+78,Female,Telangana,Pune,PG,Student,66178,Married,156,40,B-,39
+87,Female,Karnataka,Pune,PG,Developer,59407,Married,165,53,AB+,14
+62,Female,Karnataka,Mumbai,Diploma,Developer,60990,Married,175,103,AB+,20
+40,Male,Maharashtra,Hyderabad,UG,Engineer,139473,Married,140,77,O+,46
+85,Female,Delhi,Hyderabad,PG,Engineer,68141,Married,147,76,A+,72
+80,Female,Maharashtra,Pune,School,Business,66570,Single,188,50,B-,52
+82,Male,Maharashtra,Pune,School,Engineer,11015,Single,174,116,O-,8
+53,Male,Maharashtra,Cochin,PhD,Developer,71813,Single,191,42,AB+,73
+24,Male,Maharashtra,Bangalore,UG,Teacher,37712,Single,154,72,B+,51
+26,Female,Maharashtra,Chennai,UG,Developer,110497,Married,186,45,B-,56
+89,Male,Andhra Pradesh,Hyderabad,PhD,Teacher,149487,Married,195,89,O+,25
+60,Female,Karnataka,Pune,PG,Teacher,122816,Single,161,49,O-,40
+41,Male,Maharashtra,Cochin,UG,Engineer,138778,Married,153,44,A+,34
+29,Female,Karnataka,Delhi,School,Doctor,72292,Single,165,62,A+,62
+15,Female,Karnataka,Cochin,School,Student,33833,Married,167,49,O+,24
+45,Male,Kerala,Hyderabad,Diploma,Engineer,145230,Single,162,83,O+,89
+65,Male,Andhra Pradesh,Hyderabad,UG,Engineer,30309,Married,153,41,B+,74
+89,Female,Maharashtra,Cochin,PG,Doctor,16970,Married,163,52,AB+,37
+71,Female,Tamil Nadu,Chennai,PhD,Student,82474,Single,141,79,A+,1

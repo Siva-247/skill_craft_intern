@@ -1,0 +1,101 @@
+Accident_ID,Date,Time,Weather,Road_Type,Road_Condition,Light_Condition,Vehicle_Type,Speed_km_h,Weather_Visibility,Driver_Age,Driver_Gender,Alcohol_Involved,Seatbelt_Helmet,Collision_Type,Injury_Severity,Number_of_Vehicles,Location,Latitude,Longitude
+1,2023-01-01,Evening,Rain,Rural Road,Snowy,Dusk,Bus,114,Moderate,33,Male,No,Yes,Rollover,Major,1,Rural,23.321035115988945,80.91263748625154
+2,2023-01-02,Night,Rain,Expressway,Icy,Dawn,Van,65,Poor,40,Female,No,Yes,Rollover,Major,1,Rural,12.11105779358202,80.65055839187966
+3,2023-01-03,Morning,Snow,Highway,Wet,Dusk,Bike,21,Moderate,28,Female,No,No,Rollover,None,2,Rural,16.359935743120374,82.66334012387132
+4,2023-01-04,Evening,Rain,Rural Road,Icy,Dark,Bus,134,Poor,29,Female,No,Yes,Pedestrian,Minor,2,Urban,20.171351970380734,86.84425738665269
+5,2023-01-05,Evening,Rain,City Road,Icy,Daylight,Bike,133,Moderate,27,Female,No,Yes,Pedestrian,Major,1,Suburban,24.44229380226238,78.26056574223948
+6,2023-01-06,Night,Cloudy,Highway,Snowy,Dark,Auto,54,Good,49,Female,No,Yes,Head-on,Major,2,Rural,16.41879254984519,84.20429074606315
+7,2023-01-07,Morning,Snow,Highway,Snowy,Dawn,Truck,106,Poor,33,Male,Yes,Yes,Rear-end,Major,1,Urban,21.640153399429153,82.18317535192423
+8,2023-01-08,Morning,Cloudy,Highway,Dry,Dark,Car,100,Poor,25,Male,No,Yes,Rollover,Fatal,3,Rural,26.061621720015182,76.80650886304959
+9,2023-01-09,Evening,Cloudy,Rural Road,Dry,Dark,Truck,109,Good,55,Female,No,Yes,Head-on,Fatal,2,Suburban,21.469674199099178,87.81533975439284
+10,2023-01-10,Afternoon,Snow,City Road,Wet,Dawn,Bus,27,Poor,29,Female,No,Yes,Rear-end,None,2,Urban,14.960311070811773,86.3536683889247
+11,2023-01-11,Evening,Clear,Highway,Dry,Dusk,Bike,112,Poor,41,Male,No,Yes,Hit object,Minor,1,Suburban,11.414813286461147,83.85213302385166
+12,2023-01-12,Evening,Cloudy,Expressway,Icy,Dark,Bike,45,Moderate,45,Female,No,Yes,Side-impact,None,2,Suburban,25.791680856315807,87.31047112369636
+13,2023-01-13,Evening,Windy,Highway,Snowy,Dusk,Van,93,Poor,25,Female,No,Yes,Pedestrian,Minor,2,Urban,11.361579984456581,87.61129561727644
+14,2023-01-14,Evening,Windy,Highway,Dry,Dark,Bike,109,Good,45,Male,No,Yes,Hit object,Fatal,3,Urban,25.86992843563139,84.75053358087062
+15,2023-01-15,Night,Rain,Rural Road,Dry,Dusk,Van,53,Moderate,53,Female,Yes,Yes,Rear-end,Fatal,2,Urban,19.9919312784626,87.0662399105461
+16,2023-01-16,Morning,Windy,Rural Road,Wet,Dawn,Auto,134,Moderate,43,Female,No,Yes,Hit object,Fatal,3,Urban,26.964150874719238,84.55448631004711
+17,2023-01-17,Night,Rain,City Road,Wet,Dark,Car,124,Good,25,Male,No,Yes,Side-impact,None,1,Urban,24.579315008152314,84.24253389168541
+18,2023-01-18,Night,Clear,Expressway,Icy,Dawn,Bus,26,Good,67,Male,No,Yes,Rear-end,Major,2,Urban,27.964879879066736,83.13500480787332
+19,2023-01-19,Night,Snow,Rural Road,Snowy,Dark,Van,87,Moderate,45,Male,No,Yes,Hit object,Major,3,Urban,16.962100862679073,85.54889951203754
+20,2023-01-20,Evening,Snow,Highway,Wet,Dawn,Car,77,Poor,45,Female,No,No,Pedestrian,Fatal,1,Rural,24.042200911829156,74.85489189527533
+21,2023-01-21,Afternoon,Snow,City Road,Dry,Dawn,Bike,136,Moderate,54,Male,Yes,Yes,Pedestrian,Major,2,Suburban,17.832825531357116,87.85567366558071
+22,2023-01-22,Morning,Windy,Highway,Snowy,Dark,Bike,133,Good,58,Male,No,Yes,Head-on,Major,1,Urban,19.15788554516645,87.69318349941418
+23,2023-01-23,Afternoon,Clear,Highway,Snowy,Dark,Car,128,Moderate,53,Male,Yes,No,Hit object,None,2,Rural,21.66759287471229,72.52645109462206
+24,2023-01-24,Night,Windy,Rural Road,Dry,Dark,Bike,94,Good,44,Male,No,No,Rollover,Minor,1,Rural,25.852510941167758,86.86470151016573
+25,2023-01-25,Night,Windy,City Road,Wet,Daylight,Auto,48,Moderate,34,Male,No,Yes,Hit object,Fatal,1,Rural,27.72941897638802,74.31965761452201
+26,2023-01-26,Afternoon,Clear,Expressway,Dry,Dusk,Auto,139,Poor,26,Male,No,Yes,Rear-end,Fatal,3,Suburban,24.060648035696808,78.03213937666456
+27,2023-01-27,Afternoon,Clear,Expressway,Snowy,Daylight,Car,55,Moderate,50,Female,No,No,Rear-end,None,1,Urban,18.102035296844676,85.38314861324893
+28,2023-01-28,Afternoon,Clear,Rural Road,Oily,Daylight,Van,108,Moderate,37,Female,No,Yes,Hit object,None,2,Rural,18.163069038710194,74.89367812886955
+29,2023-01-29,Night,Clear,Rural Road,Oily,Dawn,Van,40,Good,30,Male,No,Yes,Side-impact,Major,2,Suburban,23.538899127011156,86.72340643414312
+30,2023-01-30,Night,Snow,City Road,Icy,Dark,Car,55,Good,45,Male,No,Yes,Pedestrian,Fatal,3,Suburban,15.05921147806114,86.97841520323935
+31,2023-01-31,Morning,Fog,Expressway,Dry,Dusk,Van,29,Good,65,Male,No,No,Rear-end,Minor,2,Suburban,12.878059923233709,81.13441920769505
+32,2023-02-01,Morning,Fog,Expressway,Dry,Dawn,Van,120,Moderate,46,Female,Yes,Yes,Pedestrian,None,2,Rural,17.028576679893202,72.114945690903
+33,2023-02-02,Night,Clear,Expressway,Icy,Daylight,Auto,92,Poor,30,Female,No,Yes,Rear-end,Minor,2,Urban,15.88306285811939,77.16668639714842
+34,2023-02-03,Afternoon,Fog,Highway,Icy,Dark,Van,43,Good,63,Female,No,No,Head-on,Minor,1,Rural,16.03723804775183,83.10468453076336
+35,2023-02-04,Afternoon,Fog,Expressway,Icy,Dawn,Truck,83,Good,52,Female,No,Yes,Rollover,Fatal,1,Rural,14.971331767848469,89.66135120449363
+36,2023-02-05,Morning,Clear,Highway,Snowy,Dark,Bus,118,Moderate,23,Female,No,Yes,Rear-end,Fatal,2,Urban,11.715584223818151,83.37264348630003
+37,2023-02-06,Night,Fog,City Road,Dry,Dawn,Bike,68,Good,35,Female,No,Yes,Pedestrian,None,3,Urban,11.303856890468035,76.67646445915487
+38,2023-02-07,Morning,Windy,Highway,Snowy,Dark,Truck,118,Poor,68,Female,Yes,No,Head-on,Fatal,1,Urban,27.791280625512535,83.412102655793
+39,2023-02-08,Morning,Rain,City Road,Icy,Daylight,Van,131,Poor,22,Female,No,Yes,Rear-end,Fatal,3,Suburban,18.27214327350966,81.7197368348854
+40,2023-02-09,Evening,Rain,Expressway,Dry,Dusk,Auto,55,Good,64,Female,No,Yes,Side-impact,Fatal,2,Urban,17.533553001714587,86.03721711272058
+41,2023-02-10,Evening,Clear,Expressway,Snowy,Daylight,Car,101,Good,42,Male,No,Yes,Rollover,Minor,2,Rural,22.554003805782187,73.92565149888524
+42,2023-02-11,Evening,Snow,City Road,Snowy,Dusk,Van,132,Moderate,19,Male,No,Yes,Rear-end,None,1,Urban,14.71031609370609,85.69850224503651
+43,2023-02-12,Afternoon,Clear,Rural Road,Icy,Dark,Auto,122,Poor,27,Male,No,Yes,Head-on,Major,2,Rural,27.14934012715383,81.74279841616999
+44,2023-02-13,Night,Snow,City Road,Dry,Dawn,Bus,115,Poor,47,Male,No,No,Side-impact,Minor,1,Suburban,24.367865245064387,89.3338560694619
+45,2023-02-14,Night,Rain,Rural Road,Icy,Daylight,Van,43,Good,67,Female,No,Yes,Hit object,Fatal,2,Rural,12.519987039308411,78.15369898869635
+46,2023-02-15,Night,Clear,Highway,Dry,Dusk,Car,42,Moderate,62,Female,No,Yes,Head-on,Minor,2,Rural,18.09887318834378,83.38719407641106
+47,2023-02-16,Night,Cloudy,Highway,Oily,Daylight,Auto,81,Poor,22,Male,Yes,Yes,Head-on,Fatal,1,Urban,25.9450112285568,88.77650589918031
+48,2023-02-17,Evening,Windy,Highway,Wet,Dusk,Auto,115,Poor,50,Female,No,Yes,Side-impact,Fatal,1,Urban,27.060444378953974,73.84517510383223
+49,2023-02-18,Afternoon,Fog,Expressway,Wet,Daylight,Auto,56,Moderate,18,Male,No,Yes,Head-on,Minor,1,Rural,18.945825691247784,88.87011277025613
+50,2023-02-19,Afternoon,Snow,Highway,Wet,Dusk,Bus,31,Moderate,35,Female,No,Yes,Side-impact,None,2,Urban,21.42799361658203,84.38194300141464
+51,2023-02-20,Evening,Cloudy,Rural Road,Icy,Dusk,Van,132,Poor,49,Male,No,Yes,Rear-end,Fatal,2,Suburban,13.83957708356528,73.22106706389309
+52,2023-02-21,Afternoon,Fog,Highway,Oily,Dark,Bus,74,Poor,64,Female,No,Yes,Side-impact,None,3,Suburban,27.8498666443286,77.4173442050427
+53,2023-02-22,Evening,Fog,City Road,Dry,Dusk,Bike,32,Moderate,66,Female,No,Yes,Side-impact,Major,1,Urban,14.938418923518537,84.74709759561507
+54,2023-02-23,Night,Clear,City Road,Snowy,Dark,Bike,42,Poor,28,Male,No,Yes,Rollover,Fatal,2,Suburban,27.026440160297135,73.21231082643789
+55,2023-02-24,Evening,Fog,Expressway,Dry,Dusk,Van,108,Good,38,Female,No,Yes,Side-impact,None,2,Urban,22.04399303287026,82.47906828317292
+56,2023-02-25,Night,Windy,City Road,Snowy,Dawn,Bus,118,Good,43,Male,No,Yes,Side-impact,None,1,Rural,21.331525512940605,78.22589502515322
+57,2023-02-26,Night,Cloudy,Rural Road,Dry,Dawn,Car,124,Moderate,42,Male,No,Yes,Hit object,Major,3,Rural,19.715704687280645,83.17647931981459
+58,2023-02-27,Morning,Fog,Highway,Oily,Dawn,Auto,49,Moderate,39,Male,No,Yes,Rear-end,None,1,Suburban,14.921386799201898,72.82335660862523
+59,2023-02-28,Evening,Clear,Expressway,Snowy,Dusk,Auto,36,Moderate,44,Male,No,Yes,Rollover,None,3,Urban,14.000976544093641,87.68766251074277
+60,2023-03-01,Morning,Windy,Highway,Icy,Dark,Van,132,Good,66,Female,No,No,Hit object,Major,2,Urban,14.748265554192981,89.52280144519315
+61,2023-03-02,Evening,Rain,Highway,Dry,Dark,Bike,81,Poor,30,Female,No,Yes,Pedestrian,Fatal,3,Suburban,14.169450456452328,89.43980139514244
+62,2023-03-03,Evening,Cloudy,Rural Road,Dry,Dusk,Bike,103,Good,50,Female,No,Yes,Rear-end,None,2,Rural,24.25293605063481,85.49373297137265
+63,2023-03-04,Morning,Fog,City Road,Snowy,Dawn,Auto,131,Poor,51,Male,No,Yes,Rear-end,None,1,Suburban,16.952129405834413,74.34155232235138
+64,2023-03-05,Morning,Clear,City Road,Icy,Dawn,Van,108,Good,58,Female,No,No,Pedestrian,None,1,Rural,11.983325501577738,85.64873752672241
+65,2023-03-06,Evening,Rain,Highway,Icy,Dark,Bus,105,Poor,52,Male,No,Yes,Side-impact,Minor,1,Urban,27.474744712393793,72.44256449625843
+66,2023-03-07,Afternoon,Rain,Expressway,Oily,Dawn,Bike,32,Good,18,Female,No,Yes,Hit object,Major,3,Rural,26.024360044378238,72.39822392752195
+67,2023-03-08,Night,Snow,City Road,Icy,Daylight,Bus,78,Moderate,38,Female,No,Yes,Head-on,Minor,2,Suburban,26.77178881431862,77.82498394469174
+68,2023-03-09,Morning,Windy,Expressway,Icy,Dark,Bike,38,Good,65,Female,Yes,Yes,Rollover,Major,1,Urban,27.9134329849894,80.79557742728399
+69,2023-03-10,Night,Fog,City Road,Icy,Dawn,Bike,68,Poor,23,Male,No,Yes,Head-on,Fatal,1,Suburban,13.956219236731284,85.86733352054029
+70,2023-03-11,Afternoon,Clear,Expressway,Wet,Dark,Truck,119,Good,45,Female,No,Yes,Pedestrian,Fatal,2,Suburban,17.736114321345198,84.29931677891709
+71,2023-03-12,Afternoon,Snow,Rural Road,Oily,Daylight,Bike,31,Good,34,Female,No,Yes,Rear-end,None,1,Rural,23.890054086969553,80.02624871478147
+72,2023-03-13,Afternoon,Windy,Expressway,Dry,Dark,Car,80,Good,22,Male,No,Yes,Rear-end,Major,2,Suburban,22.832350506914466,76.92527999306999
+73,2023-03-14,Morning,Snow,Rural Road,Snowy,Dark,Van,124,Moderate,48,Female,Yes,Yes,Rollover,Fatal,2,Rural,13.616230407777536,89.9482410028388
+74,2023-03-15,Afternoon,Cloudy,Rural Road,Dry,Dark,Van,38,Good,22,Male,No,Yes,Rear-end,Major,2,Urban,24.869163124840505,79.67126344024751
+75,2023-03-16,Morning,Windy,Expressway,Oily,Dark,Bus,95,Moderate,55,Female,Yes,Yes,Rear-end,Fatal,2,Rural,14.815489721223232,80.12496643793416
+76,2023-03-17,Afternoon,Windy,Rural Road,Snowy,Daylight,Bike,28,Moderate,20,Male,No,Yes,Rollover,Minor,2,Urban,14.804899451984593,74.94522878145004
+77,2023-03-18,Night,Fog,Highway,Oily,Dusk,Car,90,Good,40,Male,Yes,Yes,Hit object,Fatal,3,Rural,20.12856518918803,86.30657187749873
+78,2023-03-19,Night,Windy,Rural Road,Icy,Dark,Bus,47,Good,54,Female,Yes,Yes,Hit object,Minor,1,Suburban,21.079978892308954,84.48628006406679
+79,2023-03-20,Evening,Snow,City Road,Snowy,Dark,Truck,97,Good,54,Male,No,Yes,Rollover,Fatal,3,Rural,20.86146553324279,75.97385303019769
+80,2023-03-21,Night,Windy,Expressway,Icy,Dawn,Bus,114,Poor,27,Male,No,Yes,Pedestrian,None,1,Rural,12.555276235761832,73.48285882108517
+81,2023-03-22,Evening,Fog,Highway,Dry,Dark,Bus,71,Good,27,Male,No,Yes,Rear-end,Minor,3,Urban,25.91683466471647,84.24898743734484
+82,2023-03-23,Night,Fog,Expressway,Dry,Dawn,Bike,102,Moderate,36,Male,No,Yes,Rear-end,Fatal,2,Suburban,15.515200724008004,83.78120185706044
+83,2023-03-24,Morning,Cloudy,City Road,Snowy,Dusk,Truck,130,Good,34,Male,No,Yes,Pedestrian,None,1,Rural,13.201753661807672,76.91867148596776
+84,2023-03-25,Night,Snow,City Road,Snowy,Daylight,Bus,35,Poor,38,Male,Yes,Yes,Hit object,Minor,1,Suburban,26.108717357772612,89.1155441205074
+85,2023-03-26,Evening,Rain,City Road,Oily,Daylight,Car,136,Good,31,Female,No,Yes,Side-impact,None,3,Rural,27.246075469905808,74.71904205205621
+86,2023-03-27,Evening,Rain,Rural Road,Oily,Dusk,Car,88,Poor,26,Male,No,Yes,Side-impact,Major,3,Rural,25.65616949351266,79.78202641876683
+87,2023-03-28,Afternoon,Windy,Rural Road,Icy,Daylight,Van,118,Poor,63,Male,No,Yes,Side-impact,Major,1,Suburban,24.761773270322927,88.98508656301678
+88,2023-03-29,Morning,Cloudy,Expressway,Snowy,Dusk,Truck,31,Good,18,Female,No,No,Hit object,Minor,3,Rural,22.13911367086337,79.5550917046702
+89,2023-03-30,Night,Clear,Expressway,Dry,Dusk,Truck,44,Moderate,68,Female,No,No,Hit object,Fatal,3,Suburban,20.36457530035537,83.49346705795354
+90,2023-03-31,Afternoon,Windy,Highway,Oily,Dusk,Van,71,Poor,62,Female,No,Yes,Pedestrian,Minor,3,Rural,12.478774918493972,79.1566991633303
+91,2023-04-01,Night,Cloudy,Highway,Oily,Daylight,Bus,104,Good,30,Female,No,Yes,Rear-end,None,2,Urban,17.943704622201878,76.93587364227606
+92,2023-04-02,Night,Snow,Expressway,Dry,Dawn,Truck,119,Good,21,Female,No,Yes,Pedestrian,Fatal,2,Suburban,17.335704789209338,89.7115976632769
+93,2023-04-03,Afternoon,Snow,Rural Road,Oily,Dusk,Car,72,Moderate,18,Female,No,Yes,Pedestrian,Major,3,Rural,15.415814323925545,79.36801211367077
+94,2023-04-04,Afternoon,Snow,City Road,Icy,Dark,Car,42,Poor,66,Female,No,Yes,Hit object,Fatal,3,Rural,23.298141932705946,88.09378566622442
+95,2023-04-05,Afternoon,Snow,Expressway,Snowy,Daylight,Bike,35,Poor,57,Male,No,No,Side-impact,Major,2,Urban,19.429887496339106,76.13918290603955
+96,2023-04-06,Afternoon,Snow,Highway,Dry,Dusk,Truck,76,Good,49,Male,No,Yes,Head-on,Fatal,2,Suburban,12.377785670430015,75.8358846724515
+97,2023-04-07,Afternoon,Cloudy,Rural Road,Snowy,Dusk,Bus,58,Good,51,Female,No,Yes,Rear-end,Fatal,1,Rural,14.743114433146793,72.56041349192121
+98,2023-04-08,Night,Cloudy,Expressway,Oily,Dark,Van,128,Moderate,45,Male,No,Yes,Hit object,Fatal,1,Urban,22.61539898221313,83.73000285676594
+99,2023-04-09,Afternoon,Fog,Expressway,Oily,Dawn,Van,72,Moderate,48,Male,No,Yes,Side-impact,None,2,Rural,12.294224611335103,78.6334741870277
+100,2023-04-10,Morning,Rain,Rural Road,Dry,Dawn,Bus,61,Poor,25,Male,No,Yes,Head-on,None,3,Suburban,25.470517538829068,87.55844849711346
